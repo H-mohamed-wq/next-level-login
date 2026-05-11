@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fields</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="field-box">
+
+    <div class="steps">
+
+      <div class="step active">1</div>
+      <div class="line active-line"></div>
+
+      <div class="step active">2</div>
+      <div class="line"></div>
+
+      <div class="step">3</div>
+
+    </div>
+
+    <h1>Select Your Field</h1>
+
+    <div class="fields-grid">
+
+    <div
+    class="field-card active-field"
+    onclick="goToSpecialization()"
+    >
+    Programming
+    </div>
+
+    <div
+    class="field-card"
+    onclick="goToCyber()"
+    >
+    Cyber Security
+    </div>
+
+    <div class="field-card" onclick="window.location.href='it.html'">
+    IT
+    </div>
+
+    <div class="field-card" onclick="window.location.href='pharmacy.html'">
+    Pharmacy
+    </div>
+
+    <div class="field-card" onclick="window.location.href='medicine.html'">
+    Medicine
+    </div>
+
+    <div class="field-card" onclick="window.location.href='others.html'">
+    Others
+    </div>
+
+    </div>
+
+  </div>
+
+<script>
+
+function goToSpecialization(){
+
+  window.location.href =
+  "specialization.html";
+
+}
+
+function goToCyber(){
+
+  window.location.href =
+  "cyber-security.html";
+
+}
+
+</script>
+
+</body>
+</html>

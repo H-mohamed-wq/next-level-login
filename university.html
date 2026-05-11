@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>University</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="university-box">
+
+    <div class="steps">
+
+      <div class="step active">1</div>
+      <div class="line"></div>
+
+      <div class="step">2</div>
+      <div class="line"></div>
+
+      <div class="step">3</div>
+
+    </div>
+
+    <h1>Are you?</h1>
+
+    <div class="university-cards">
+
+      <div class="uni-card student" onclick="goToFields()">
+
+        <h2>Student</h2>
+
+        <p>
+          Currently enrolled in university
+        </p>
+
+      </div>
+
+      <div class="uni-card graduate" onclick="goToFields()">
+
+        <h2>Graduate</h2>
+
+        <p>
+          Completed my studies
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+function goToFields(){
+
+  window.location.href = "fields.html";
+
+}
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>

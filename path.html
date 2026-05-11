@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose Path</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="path-container">
+
+    <h1>Choose Your Path</h1>
+
+    <p>Select what best describes you</p>
+
+    <div class="cards">
+
+<div class="card" onclick="goUniversity()">
+
+  <div class="icon blue">🎓</div>
+
+  <h2>University</h2>
+
+  <span>
+    I'm a student or graduate
+    looking to learn and grow
+  </span>
+
+</div>
+
+      <div class="card" onclick="goJobs()">
+        <div class="icon purple">💼</div>
+
+        <h2>Find a Job</h2>
+
+        <span>
+          I'm actively seeking job
+          opportunities
+        </span>
+      </div>
+
+      <div class="card" onclick="window.location.href='company.html'">
+        <div class="icon pink">🏢</div>
+
+        <h2>Company</h2>
+
+        <span>
+          I represent a company
+          looking for talent
+        </span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+function goToUniversity(){
+
+  window.location.href = "university.html";
+
+}
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>
